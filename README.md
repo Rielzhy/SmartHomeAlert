@@ -10,8 +10,6 @@ Proyek ini bertujuan untuk membangun platform sistem peringatan dini berbasis Io
 
 ## 🖼️ Screenshot Antarmuka (UI)
 
-Berikut adalah tampilan antarmuka dari proyek Smart Home Alert:
-
 | Landing Page | Fitur |
 | :---: | :---: |
 | <img src="https://raw.githubusercontent.com/Rielzhy/SmartHomeAlert/main/images/LandingPage.png" alt="Landing Page" width="400"/> | <img src="https://raw.githubusercontent.com/Rielzhy/SmartHomeAlert/main/images/fitur.png" alt="Fitur" width="400"/> |
@@ -47,7 +45,7 @@ Pemilik rumah tidak selalu dapat memantau kondisi rumah secara langsung ketika s
 - **Database:** PostgreSQL (Supabase)
 
 ## 👥 Tim Kolaborator
-- [Nama Kamu] - [Peran]
+- Muhammad_Najriel Ramdhani
 
 ## 📂 Cara Menjalankan Proyek
 1. Clone repository ini: `git clone [URL_REPO_GITHUB_KAMU]`
