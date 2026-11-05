@@ -10,17 +10,13 @@ Proyek ini bertujuan untuk membangun platform sistem peringatan dini berbasis Io
 
 ## 🖼️ Screenshot Antarmuka (UI)
 
-Berikut adalah tampilan antarmuka dari proyek Smart Home Alert:
-
 | Landing Page | Fitur |
 | :---: | :---: |
-| <img src="public/images/LandingPage.png" alt="Landing Page" width="400"/> | <img src="public/images/fitur.png" alt="Fitur" width="400"/> |
+| <img src="LandingPage.png" alt="Landing Page" width="400"/> | <img src="fitur.png" alt="Fitur" width="400"/> |
 
 | Cara Kerja | Kontak |
 | :---: | :---: |
-| <img src="public/images/Cara_Kerja.png" alt="Cara Kerja" width="400"/> | <img src="public/images/Kontak.png" alt="Kontak" width="400"/> |
-
----
+| <img src="Cara_Kerja.png" alt="Cara Kerja" width="400"/> | <img src="Kontak.png" alt="Kontak" width="400"/> |
 
 ## 📖 Latar Belakang & Masalah
 
