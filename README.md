@@ -12,11 +12,11 @@ Proyek ini bertujuan untuk membangun platform sistem peringatan dini berbasis Io
 
 | Landing Page | Fitur |
 | :---: | :---: |
-| <img src="https://raw.githubusercontent.com/Rielzhy/SmartHomeAlert/main/images/LandingPage.png" alt="Landing Page" width="400"/> | <img src="https://raw.githubusercontent.com/Rielzhy/SmartHomeAlert/main/images/fitur.png" alt="Fitur" width="400"/> |
+| <img src="https://raw.githubusercontent.com/Rielzhy/SmartHomeAlert/main/public/images/LandingPage.png" alt="Landing Page" width="400"/> | <img src="https://raw.githubusercontent.com/Rielzhy/SmartHomeAlert/main/public/images/fitur.png" alt="Fitur" width="400"/> |
 
 | Cara Kerja | Kontak |
 | :---: | :---: |
-| <img src="https://raw.githubusercontent.com/Rielzhy/SmartHomeAlert/main/images/Cara_Kerja.png" alt="Cara Kerja" width="400"/> | <img src="https://raw.githubusercontent.com/Rielzhy/SmartHomeAlert/main/images/Kontak.png" alt="Kontak" width="400"/> |
+| <img src="https://raw.githubusercontent.com/Rielzhy/SmartHomeAlert/main/public/images/Cara_Kerja.png" alt="Cara Kerja" width="400"/> | <img src="https://raw.githubusercontent.com/Rielzhy/SmartHomeAlert/main/public/images/Kontak.png" alt="Kontak" width="400"/> |
 
 ---
 
