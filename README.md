@@ -10,17 +10,17 @@ Proyek ini bertujuan untuk membangun platform sistem peringatan dini berbasis Io
 
 ## 🖼️ Screenshot Antarmuka (UI)
 
-## 🖼️ Screenshot Antarmuka (UI)
-
 Berikut adalah tampilan antarmuka dari proyek Smart Home Alert:
 
 | Landing Page | Fitur |
 | :---: | :---: |
-| <img src="https://github.com/Rielzhy/SmartHomeAlert/blob/main/SmartHomeAlert/public/images/LandingPage.png?raw=true" alt="Landing Page" width="400"/> | <img src="https://github.com/Rielzhy/SmartHomeAlert/blob/main/SmartHomeAlert/public/images/fitur.png?raw=true" alt="Fitur" width="400"/> |
+| <img src="https://raw.githubusercontent.com/Rielzhy/SmartHomeAlert/main/images/LandingPage.png" alt="Landing Page" width="400"/> | <img src="https://raw.githubusercontent.com/Rielzhy/SmartHomeAlert/main/images/fitur.png" alt="Fitur" width="400"/> |
 
 | Cara Kerja | Kontak |
 | :---: | :---: |
-| <img src="https://github.com/Rielzhy/SmartHomeAlert/blob/main/SmartHomeAlert/public/images/Cara_Kerja.png?raw=true" alt="Cara Kerja" width="400"/> | <img src="https://github.com/Rielzhy/SmartHomeAlert/blob/main/SmartHomeAlert/public/images/Kontak.png?raw=true" alt="Kontak" width="400"/> |
+| <img src="https://raw.githubusercontent.com/Rielzhy/SmartHomeAlert/main/images/Cara_Kerja.png" alt="Cara Kerja" width="400"/> | <img src="https://raw.githubusercontent.com/Rielzhy/SmartHomeAlert/main/images/Kontak.png" alt="Kontak" width="400"/> |
+
+---
 
 ## 📖 Latar Belakang & Masalah
 
@@ -44,10 +44,10 @@ Pemilik rumah tidak selalu dapat memantau kondisi rumah secara langsung ketika s
 ## 🛠️ Teknologi yang Digunakan
 - **Backend:** Laravel (PHP)
 - **Frontend:** HTML, CSS, JavaScript
-- **Database:** MySQL
+- **Database:** PostgreSQL (Supabase)
 
 ## 👥 Tim Kolaborator
-- [Muhammad_Najriel_Ramdhani] 
+- [Nama Kamu] - [Peran]
 
 ## 📂 Cara Menjalankan Proyek
 1. Clone repository ini: `git clone [URL_REPO_GITHUB_KAMU]`
@@ -55,7 +55,7 @@ Pemilik rumah tidak selalu dapat memantau kondisi rumah secara langsung ketika s
 3. Install dependensi PHP: `composer install`
 4. Copy file environment: `cp .env.example .env`
 5. Generate application key: `php artisan key:generate`
-6. Sesuaikan konfigurasi database di file `.env`
+6. Sesuaikan konfigurasi database Supabase di file `.env`
 7. Jalankan migrasi database: `php artisan migrate`
 8. Jalankan server lokal: `php artisan serve`
 9. Buka `http://127.0.0.1:8000` di browser.
