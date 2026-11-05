@@ -1,6 +1,6 @@
-# Smart Home Alert 🏠🚨
+# Smart Home Alert 
 
-## 📌 Tema Proyek Kolaboratif
+## Tema Proyek Kolaboratif
 **Tema:** IoT (Internet of Things) - Sistem Keamanan Rumah Cerdas
 
 **Deskripsi Singkat:**
@@ -8,7 +8,7 @@ Proyek ini bertujuan untuk membangun platform sistem peringatan dini berbasis Io
 
 ---
 
-## 🖼️ Screenshot Antarmuka (UI)
+## Screenshot Antarmuka (UI)
 
 | Landing Page | Fitur |
 | :---: | :---: |
@@ -20,32 +20,29 @@ Proyek ini bertujuan untuk membangun platform sistem peringatan dini berbasis Io
 
 ---
 
-## 📖 Latar Belakang & Masalah
+## Latar Belakang & Masalah
 
 Pemilik rumah tidak selalu dapat memantau kondisi rumah secara langsung ketika sedang bepergian atau berada di luar. Risiko seperti kebakaran akibat kelalaian peralatan rumah tangga, peningkatan suhu, dan gerakan mencurigakan dapat terjadi tanpa segera diketahui. 
 
 **Smart Home Alert** dirancang sebagai sistem peringatan dini berbasis IoT yang memanfaatkan sensor suhu dan sensor jarak untuk mendeteksi potensi bahaya, lalu memberikan notifikasi ke *smartphone* serta alarm di rumah.
 
-### 🚨 Masalah Utama yang Diselesaikan:
-- 🏠 **Sulit memantau rumah dari jauh:** Kondisi rumah tidak dapat dipantau secara langsung saat bepergian.
-- 🚨 **Terlambat mengetahui kondisi berbahaya:** Kebakaran, peningkatan suhu, atau gerakan mencurigakan diketahui saat sudah terlambat.
-- 🛡️ **Kekhawatiran terhadap alarm palsu atau kerusakan alat:** Ragu terhadap keandalan sistem dapat mengurangi kepercayaan dan kenyamanan pengguna.
+### Masalah Utama yang Diselesaikan:
+- **Sulit memantau rumah dari jauh:** Kondisi rumah tidak dapat dipantau secara langsung saat bepergian.
+- **Terlambat mengetahui kondisi berbahaya:** Kebakaran, peningkatan suhu, atau gerakan mencurigakan diketahui saat sudah terlambat.
+- **Kekhawatiran terhadap alarm palsu atau kerusakan alat:** Ragu terhadap keandalan sistem dapat mengurangi kepercayaan dan kenyamanan pengguna.
 
 ---
 
-## 🚀 Fitur Utama
+## Fitur Utama
 - Pemantauan suhu ruangan secara *real-time*.
 - Deteksi gerakan mencurigakan menggunakan sensor jarak.
 - Notifikasi langsung ke *smartphone*.
 - Alarm peringatan dini di rumah.
 
-## 🛠️ Teknologi yang Digunakan
+## Teknologi yang Digunakan
 - **Backend:** Laravel (PHP)
 - **Frontend:** HTML, CSS, JavaScript
 - **Database:** PostgreSQL (Supabase)
-
-## 👥 Tim Kolaborator
-- Muhammad_Najriel Ramdhani
 
 ## 📂 Cara Menjalankan Proyek
 1. Clone repository ini: `git clone [URL_REPO_GITHUB_KAMU]`
