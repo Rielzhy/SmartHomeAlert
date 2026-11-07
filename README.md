@@ -46,8 +46,15 @@ Pemilik rumah tidak selalu dapat memantau kondisi rumah secara langsung ketika s
 - **Frontend:** HTML, CSS, JavaScript
 - **Database:** PostgreSQL (Supabase)
 
+## Tim Kolaborator ##
+ Cintya Siti Febrani (240160121016)
+ Firas Melani (240160121120)
+ Muhammad Najriel Ramdhani (240160121084) 
+ Muhammad Zaky Rizqiansyah (240160121088)
+ Nida Nuraziza (240160121132)
+
 ## 📂 Cara Menjalankan Proyek
-1. Clone repository ini: `git clone [URL_REPO_GITHUB_KAMU]`
+1. Clone repository ini: `git clone`
 2. Masuk ke folder proyek: `cd SmartHomeAlert`
 3. Install dependensi PHP: `composer install`
 4. Copy file environment: `cp .env.example .env`
