@@ -47,11 +47,12 @@ Pemilik rumah tidak selalu dapat memantau kondisi rumah secara langsung ketika s
 - **Database:** PostgreSQL (Supabase)
 
 ## Tim Kolaborator ##
- Cintya Siti Febrani (240160121016)
- Firas Melani (240160121120)
- Muhammad Najriel Ramdhani (240160121084) 
- Muhammad Zaky Rizqiansyah (240160121088)
- Nida Nuraziza (240160121132)
+1. Cintya Siti Febrani (240160121016)
+2. Firas Melani (240160121120)
+3. Muhamad Turmuzi (240160121077) 
+4. Muhammad Najriel Ramdhani (240160121084) 
+5. Muhammad Zaky Rizqiansyah (240160121088)
+6. Nida Nuraziza (240160121132)
 
 ## 📂 Cara Menjalankan Proyek
 1. Clone repository ini: `git clone`
