@@ -26,9 +26,9 @@ header{position:sticky;top:0;z-index:10;background:rgba(244,246,245,.92);backdro
 header .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
 .brand{display:flex;align-items:center;gap:10px;font-weight:700;text-decoration:none;color:var(--brand)}
 .brand svg{width:28px;height:28px}
-nav a{margin-left:22px;font-size:14px;font-weight:500;text-decoration:none;color:var(--mute)}
+nav a{margin-left:16px;font-size:14px;font-weight:500;text-decoration:none;color:var(--mute)}
 nav a:hover{color:var(--ink)}
-@media(max-width:640px){nav a:not(.btn){display:none}}
+@media(max-width:640px){nav a:not(.btn){display:none}.brand{font-size:15px}}
 
 .btn{display:inline-block;padding:12px 22px;border-radius:10px;background:var(--ink);color:#fff;font-weight:700;font-size:15px;text-decoration:none;border:0;cursor:pointer;font-family:inherit}
 .btn.alt{background:transparent;color:var(--ink);border:1px solid var(--line)}
@@ -92,7 +92,12 @@ footer{padding:32px 0;color:var(--mute);font-size:14px;border-top:1px solid var(
     <nav>
       <a href="#fitur">Fitur</a>
       <a href="#cara-kerja">Cara kerja</a>
-      <a class="btn" href="#kontak">Hubungi kami</a>
+      @auth
+        <a href="{{ route('dashboard') }}" class="btn">Dashboard</a>
+      @else
+        <a href="{{ route('register') }}">Daftar</a>
+        <a href="{{ route('login') }}" class="btn">Masuk</a>
+      @endauth
     </nav>
   </div>
 </header>
